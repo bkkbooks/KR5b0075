@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5b0075/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5b0075/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 上清金母求仙上法
+  date: '2015-08-28 23:48:21.674643'
+  source:
+    repository: kanripo
+    path: KR5b0075
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0075_000-ZTDZ.yaml, hash: 'sha256:212d16dd21ef8d372fce11fd97140e444aee3c22e029902b6f15a45904ad9916'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0075_000-ZTDZ.markers.yaml, hash: 'sha256:3d54a034f4732d3dffbf23969fb50cd243fa6e62beb4e307ca24d133e773ef74'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0075_SJB_000-060366c
+    span:
+    - body
+    - 0
+    - 2083
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:40f753ad7bcea2a1fba91263a3e6410e5fbb02a8be2edcf32a6c739234563a69
